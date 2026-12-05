@@ -1,0 +1,1247 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.074
+ },
+ {
+  "word": "city",
+  "start": 0.114,
+  "end": 0.298
+ },
+ {
+  "word": "was",
+  "start": 0.338,
+  "end": 0.486
+ },
+ {
+  "word": "flattened",
+  "start": 0.526,
+  "end": 0.894
+ },
+ {
+  "word": "by",
+  "start": 0.934,
+  "end": 1.045
+ },
+ {
+  "word": "one",
+  "start": 1.085,
+  "end": 1.232
+ },
+ {
+  "word": "ship",
+  "start": 1.272,
+  "end": 1.457
+ },
+ {
+  "word": "and",
+  "start": 1.497,
+  "end": 1.644
+ },
+ {
+  "word": "nobody",
+  "start": 1.684,
+  "end": 1.942
+ },
+ {
+  "word": "there",
+  "start": 1.982,
+  "end": 2.204
+ },
+ {
+  "word": "knew",
+  "start": 2.244,
+  "end": 2.428
+ },
+ {
+  "word": "the",
+  "start": 2.468,
+  "end": 2.615
+ },
+ {
+  "word": "ship",
+  "start": 2.655,
+  "end": 2.84
+ },
+ {
+  "word": "was",
+  "start": 2.88,
+  "end": 3.027
+ },
+ {
+  "word": "a",
+  "start": 3.067,
+  "end": 3.141
+ },
+ {
+  "word": "bomb.",
+  "start": 3.181,
+  "end": 3.402
+ },
+ {
+  "word": "Halifax,",
+  "start": 3.402,
+  "end": 3.802
+ },
+ {
+  "word": "Nova",
+  "start": 3.842,
+  "end": 4.064
+ },
+ {
+  "word": "Scotia,",
+  "start": 4.104,
+  "end": 4.459
+ },
+ {
+  "word": "December",
+  "start": 4.499,
+  "end": 4.899
+ },
+ {
+  "word": "sixth,",
+  "start": 4.939,
+  "end": 5.25
+ },
+ {
+  "word": "nineteen",
+  "start": 5.29,
+  "end": 5.689
+ },
+ {
+  "word": "seventeen.",
+  "start": 5.729,
+  "end": 6.218
+ },
+ {
+  "word": "The",
+  "start": 6.218,
+  "end": 6.355
+ },
+ {
+  "word": "French",
+  "start": 6.395,
+  "end": 6.636
+ },
+ {
+  "word": "ship",
+  "start": 6.676,
+  "end": 6.847
+ },
+ {
+  "word": "Mont-Blanc",
+  "start": 6.887,
+  "end": 7.265
+ },
+ {
+  "word": "carried",
+  "start": 7.305,
+  "end": 7.58
+ },
+ {
+  "word": "nearly",
+  "start": 7.62,
+  "end": 7.86
+ },
+ {
+  "word": "three",
+  "start": 7.9,
+  "end": 8.106
+ },
+ {
+  "word": "thousand",
+  "start": 8.146,
+  "end": 8.456
+ },
+ {
+  "word": "tonnes",
+  "start": 8.496,
+  "end": 8.736
+ },
+ {
+  "word": "of",
+  "start": 8.776,
+  "end": 8.879
+ },
+ {
+  "word": "explosives",
+  "start": 8.919,
+  "end": 9.297
+ },
+ {
+  "word": "for",
+  "start": 9.337,
+  "end": 9.474
+ },
+ {
+  "word": "the",
+  "start": 9.514,
+  "end": 9.652
+ },
+ {
+  "word": "war",
+  "start": 9.692,
+  "end": 9.829
+ },
+ {
+  "word": "in",
+  "start": 9.869,
+  "end": 9.972
+ },
+ {
+  "word": "Europe.",
+  "start": 10.012,
+  "end": 10.287
+ },
+ {
+  "word": "It",
+  "start": 10.287,
+  "end": 10.474
+ },
+ {
+  "word": "flew",
+  "start": 10.514,
+  "end": 10.827
+ },
+ {
+  "word": "no",
+  "start": 10.867,
+  "end": 11.054
+ },
+ {
+  "word": "warning",
+  "start": 11.094,
+  "end": 11.594
+ },
+ {
+  "word": "flag.",
+  "start": 11.634,
+  "end": 12.009
+ },
+ {
+  "word": "At",
+  "start": 12.009,
+  "end": 12.127
+ },
+ {
+  "word": "half",
+  "start": 12.167,
+  "end": 12.364
+ },
+ {
+  "word": "past",
+  "start": 12.404,
+  "end": 12.601
+ },
+ {
+  "word": "eight,",
+  "start": 12.641,
+  "end": 12.917
+ },
+ {
+  "word": "the",
+  "start": 12.957,
+  "end": 13.115
+ },
+ {
+  "word": "Mont-Blanc",
+  "start": 13.155,
+  "end": 13.588
+ },
+ {
+  "word": "met",
+  "start": 13.628,
+  "end": 13.786
+ },
+ {
+  "word": "the",
+  "start": 13.826,
+  "end": 13.983
+ },
+ {
+  "word": "Norwegian",
+  "start": 14.023,
+  "end": 14.417
+ },
+ {
+  "word": "ship",
+  "start": 14.457,
+  "end": 14.654
+ },
+ {
+  "word": "Imo",
+  "start": 14.694,
+  "end": 14.852
+ },
+ {
+  "word": "in",
+  "start": 14.892,
+  "end": 15.01
+ },
+ {
+  "word": "the",
+  "start": 15.05,
+  "end": 15.207
+ },
+ {
+  "word": "narrow",
+  "start": 15.247,
+  "end": 15.523
+ },
+ {
+  "word": "channel.",
+  "start": 15.563,
+  "end": 15.918
+ },
+ {
+  "word": "Both",
+  "start": 15.918,
+  "end": 16.198
+ },
+ {
+  "word": "tried",
+  "start": 16.238,
+  "end": 16.575
+ },
+ {
+  "word": "to",
+  "start": 16.615,
+  "end": 16.783
+ },
+ {
+  "word": "pass.",
+  "start": 16.823,
+  "end": 17.16
+ },
+ {
+  "word": "They",
+  "start": 17.16,
+  "end": 17.407
+ },
+ {
+  "word": "scraped",
+  "start": 17.447,
+  "end": 17.842
+ },
+ {
+  "word": "together,",
+  "start": 17.882,
+  "end": 18.376
+ },
+ {
+  "word": "slow",
+  "start": 18.416,
+  "end": 18.663
+ },
+ {
+  "word": "as",
+  "start": 18.703,
+  "end": 18.851
+ },
+ {
+  "word": "walking.",
+  "start": 18.891,
+  "end": 19.336
+ },
+ {
+  "word": "The",
+  "start": 19.336,
+  "end": 19.494
+ },
+ {
+  "word": "crash",
+  "start": 19.534,
+  "end": 19.772
+ },
+ {
+  "word": "broke",
+  "start": 19.812,
+  "end": 20.051
+ },
+ {
+  "word": "open",
+  "start": 20.091,
+  "end": 20.289
+ },
+ {
+  "word": "barrels",
+  "start": 20.329,
+  "end": 20.646
+ },
+ {
+  "word": "of",
+  "start": 20.686,
+  "end": 20.805
+ },
+ {
+  "word": "benzol",
+  "start": 20.845,
+  "end": 21.123
+ },
+ {
+  "word": "on",
+  "start": 21.163,
+  "end": 21.282
+ },
+ {
+  "word": "deck,",
+  "start": 21.322,
+  "end": 21.56
+ },
+ {
+  "word": "and",
+  "start": 21.6,
+  "end": 21.759
+ },
+ {
+  "word": "sparks",
+  "start": 21.799,
+  "end": 22.077
+ },
+ {
+  "word": "set",
+  "start": 22.117,
+  "end": 22.275
+ },
+ {
+  "word": "them",
+  "start": 22.315,
+  "end": 22.514
+ },
+ {
+  "word": "alight.",
+  "start": 22.554,
+  "end": 22.871
+ },
+ {
+  "word": "The",
+  "start": 22.871,
+  "end": 23.141
+ },
+ {
+  "word": "crew",
+  "start": 23.181,
+  "end": 23.518
+ },
+ {
+  "word": "rowed",
+  "start": 23.558,
+  "end": 23.962
+ },
+ {
+  "word": "away.",
+  "start": 24.002,
+  "end": 24.407
+ },
+ {
+  "word": "The",
+  "start": 24.407,
+  "end": 24.569
+ },
+ {
+  "word": "burning",
+  "start": 24.609,
+  "end": 24.933
+ },
+ {
+  "word": "ship",
+  "start": 24.973,
+  "end": 25.176
+ },
+ {
+  "word": "drifted",
+  "start": 25.216,
+  "end": 25.54
+ },
+ {
+  "word": "toward",
+  "start": 25.58,
+  "end": 25.863
+ },
+ {
+  "word": "the",
+  "start": 25.903,
+  "end": 26.065
+ },
+ {
+  "word": "pier,",
+  "start": 26.105,
+  "end": 26.348
+ },
+ {
+  "word": "while",
+  "start": 26.388,
+  "end": 26.631
+ },
+ {
+  "word": "crowds",
+  "start": 26.671,
+  "end": 26.955
+ },
+ {
+  "word": "gathered",
+  "start": 26.995,
+  "end": 27.359
+ },
+ {
+  "word": "to",
+  "start": 27.399,
+  "end": 27.521
+ },
+ {
+  "word": "watch",
+  "start": 27.561,
+  "end": 27.804
+ },
+ {
+  "word": "the",
+  "start": 27.844,
+  "end": 28.006
+ },
+ {
+  "word": "fire.",
+  "start": 28.046,
+  "end": 28.289
+ },
+ {
+  "word": "Twenty",
+  "start": 28.289,
+  "end": 28.571
+ },
+ {
+  "word": "minutes",
+  "start": 28.611,
+  "end": 28.933
+ },
+ {
+  "word": "later,",
+  "start": 28.973,
+  "end": 29.254
+ },
+ {
+  "word": "at",
+  "start": 29.294,
+  "end": 29.415
+ },
+ {
+  "word": "nine",
+  "start": 29.455,
+  "end": 29.656
+ },
+ {
+  "word": "oh",
+  "start": 29.696,
+  "end": 29.817
+ },
+ {
+  "word": "four,",
+  "start": 29.857,
+  "end": 30.098
+ },
+ {
+  "word": "the",
+  "start": 30.138,
+  "end": 30.299
+ },
+ {
+  "word": "Mont-Blanc",
+  "start": 30.339,
+  "end": 30.782
+ },
+ {
+  "word": "exploded",
+  "start": 30.822,
+  "end": 31.184
+ },
+ {
+  "word": "the",
+  "start": 31.224,
+  "end": 31.385
+ },
+ {
+  "word": "biggest",
+  "start": 31.425,
+  "end": 31.747
+ },
+ {
+  "word": "human-made",
+  "start": 31.787,
+  "end": 32.23
+ },
+ {
+  "word": "explosion",
+  "start": 32.27,
+  "end": 32.672
+ },
+ {
+  "word": "the",
+  "start": 32.712,
+  "end": 32.873
+ },
+ {
+  "word": "world",
+  "start": 32.913,
+  "end": 33.154
+ },
+ {
+  "word": "had",
+  "start": 33.194,
+  "end": 33.355
+ },
+ {
+  "word": "ever",
+  "start": 33.395,
+  "end": 33.597
+ },
+ {
+  "word": "seen.",
+  "start": 33.637,
+  "end": 33.878
+ },
+ {
+  "word": "Luckily,",
+  "start": 33.878,
+  "end": 34.191
+ },
+ {
+  "word": "the",
+  "start": 34.231,
+  "end": 34.37
+ },
+ {
+  "word": "crew",
+  "start": 34.41,
+  "end": 34.583
+ },
+ {
+  "word": "warned",
+  "start": 34.623,
+  "end": 34.867
+ },
+ {
+  "word": "some",
+  "start": 34.907,
+  "end": 35.08
+ },
+ {
+  "word": "people",
+  "start": 35.12,
+  "end": 35.363
+ },
+ {
+  "word": "as",
+  "start": 35.403,
+  "end": 35.508
+ },
+ {
+  "word": "they",
+  "start": 35.548,
+  "end": 35.721
+ },
+ {
+  "word": "rowed",
+  "start": 35.761,
+  "end": 35.97
+ },
+ {
+  "word": "away,",
+  "start": 36.01,
+  "end": 36.218
+ },
+ {
+  "word": "and",
+  "start": 36.258,
+  "end": 36.397
+ },
+ {
+  "word": "a",
+  "start": 36.437,
+  "end": 36.507
+ },
+ {
+  "word": "train",
+  "start": 36.547,
+  "end": 36.755
+ },
+ {
+  "word": "dispatcher",
+  "start": 36.795,
+  "end": 37.177
+ },
+ {
+  "word": "stayed",
+  "start": 37.217,
+  "end": 37.46
+ },
+ {
+  "word": "at",
+  "start": 37.5,
+  "end": 37.605
+ },
+ {
+  "word": "his",
+  "start": 37.645,
+  "end": 37.784
+ },
+ {
+  "word": "telegraph,",
+  "start": 37.824,
+  "end": 38.206
+ },
+ {
+  "word": "warning",
+  "start": 38.246,
+  "end": 38.524
+ },
+ {
+  "word": "an",
+  "start": 38.564,
+  "end": 38.668
+ },
+ {
+  "word": "express",
+  "start": 38.708,
+  "end": 38.986
+ },
+ {
+  "word": "train",
+  "start": 39.026,
+  "end": 39.234
+ },
+ {
+  "word": "to",
+  "start": 39.274,
+  "end": 39.378
+ },
+ {
+  "word": "stop.",
+  "start": 39.418,
+  "end": 39.627
+ },
+ {
+  "word": "Unluckily,",
+  "start": 39.627,
+  "end": 40.089
+ },
+ {
+  "word": "nearly",
+  "start": 40.129,
+  "end": 40.423
+ },
+ {
+  "word": "two",
+  "start": 40.463,
+  "end": 40.632
+ },
+ {
+  "word": "thousand",
+  "start": 40.672,
+  "end": 41.05
+ },
+ {
+  "word": "people",
+  "start": 41.09,
+  "end": 41.384
+ },
+ {
+  "word": "were",
+  "start": 41.424,
+  "end": 41.634
+ },
+ {
+  "word": "killed,",
+  "start": 41.674,
+  "end": 42.01
+ },
+ {
+  "word": "and",
+  "start": 42.05,
+  "end": 42.218
+ },
+ {
+  "word": "nine",
+  "start": 42.258,
+  "end": 42.469
+ },
+ {
+  "word": "thousand",
+  "start": 42.509,
+  "end": 42.887
+ },
+ {
+  "word": "were",
+  "start": 42.927,
+  "end": 43.137
+ },
+ {
+  "word": "hurt.",
+  "start": 43.177,
+  "end": 43.429
+ },
+ {
+  "word": "The",
+  "start": 43.429,
+  "end": 43.662
+ },
+ {
+  "word": "cargo",
+  "start": 43.702,
+  "end": 44.052
+ },
+ {
+  "word": "was",
+  "start": 44.092,
+  "end": 44.325
+ },
+ {
+  "word": "not",
+  "start": 44.365,
+  "end": 44.598
+ },
+ {
+  "word": "one",
+  "start": 44.638,
+  "end": 44.871
+ },
+ {
+  "word": "explosion.",
+  "start": 44.911,
+  "end": 45.551
+ },
+ {
+  "word": "It",
+  "start": 45.551,
+  "end": 45.767
+ },
+ {
+  "word": "was",
+  "start": 45.807,
+  "end": 46.094
+ },
+ {
+  "word": "a",
+  "start": 46.134,
+  "end": 46.278
+ },
+ {
+  "word": "chain.",
+  "start": 46.318,
+  "end": 46.82
+ },
+ {
+  "word": "The",
+  "start": 46.82,
+  "end": 46.979
+ },
+ {
+  "word": "benzol",
+  "start": 47.019,
+  "end": 47.298
+ },
+ {
+  "word": "burned",
+  "start": 47.338,
+  "end": 47.616
+ },
+ {
+  "word": "first,",
+  "start": 47.656,
+  "end": 47.934
+ },
+ {
+  "word": "heating",
+  "start": 47.974,
+  "end": 48.293
+ },
+ {
+  "word": "the",
+  "start": 48.333,
+  "end": 48.492
+ },
+ {
+  "word": "picric",
+  "start": 48.532,
+  "end": 48.81
+ },
+ {
+  "word": "acid",
+  "start": 48.85,
+  "end": 49.049
+ },
+ {
+  "word": "and",
+  "start": 49.089,
+  "end": 49.248
+ },
+ {
+  "word": "TNT",
+  "start": 49.288,
+  "end": 49.447
+ },
+ {
+  "word": "below,",
+  "start": 49.487,
+  "end": 49.765
+ },
+ {
+  "word": "until",
+  "start": 49.805,
+  "end": 50.044
+ },
+ {
+  "word": "the",
+  "start": 50.084,
+  "end": 50.243
+ },
+ {
+  "word": "whole",
+  "start": 50.283,
+  "end": 50.521
+ },
+ {
+  "word": "load",
+  "start": 50.561,
+  "end": 50.76
+ },
+ {
+  "word": "went",
+  "start": 50.8,
+  "end": 50.999
+ },
+ {
+  "word": "off",
+  "start": 51.039,
+  "end": 51.198
+ },
+ {
+  "word": "at",
+  "start": 51.238,
+  "end": 51.357
+ },
+ {
+  "word": "once.",
+  "start": 51.397,
+  "end": 51.636
+ },
+ {
+  "word": "It",
+  "start": 51.636,
+  "end": 51.761
+ },
+ {
+  "word": "is",
+  "start": 51.801,
+  "end": 51.926
+ },
+ {
+  "word": "like",
+  "start": 51.966,
+  "end": 52.175
+ },
+ {
+  "word": "a",
+  "start": 52.215,
+  "end": 52.298
+ },
+ {
+  "word": "row",
+  "start": 52.338,
+  "end": 52.505
+ },
+ {
+  "word": "of",
+  "start": 52.545,
+  "end": 52.671
+ },
+ {
+  "word": "dominoes",
+  "start": 52.711,
+  "end": 53.086
+ },
+ {
+  "word": "push",
+  "start": 53.126,
+  "end": 53.335
+ },
+ {
+  "word": "the",
+  "start": 53.375,
+  "end": 53.542
+ },
+ {
+  "word": "first",
+  "start": 53.582,
+  "end": 53.832
+ },
+ {
+  "word": "one,",
+  "start": 53.872,
+  "end": 54.081
+ },
+ {
+  "word": "and",
+  "start": 54.121,
+  "end": 54.288
+ },
+ {
+  "word": "the",
+  "start": 54.328,
+  "end": 54.495
+ },
+ {
+  "word": "last",
+  "start": 54.535,
+  "end": 54.743
+ },
+ {
+  "word": "one",
+  "start": 54.783,
+  "end": 54.95
+ },
+ {
+  "word": "falls",
+  "start": 54.99,
+  "end": 55.241
+ },
+ {
+  "word": "just",
+  "start": 55.281,
+  "end": 55.489
+ },
+ {
+  "word": "as",
+  "start": 55.529,
+  "end": 55.654
+ },
+ {
+  "word": "hard.",
+  "start": 55.694,
+  "end": 55.945
+ },
+ {
+  "word": "After",
+  "start": 55.945,
+  "end": 56.19
+ },
+ {
+  "word": "that,",
+  "start": 56.23,
+  "end": 56.474
+ },
+ {
+  "word": "ships",
+  "start": 56.514,
+  "end": 56.759
+ },
+ {
+  "word": "carrying",
+  "start": 56.799,
+  "end": 57.166
+ },
+ {
+  "word": "explosives",
+  "start": 57.206,
+  "end": 57.655
+ },
+ {
+  "word": "had",
+  "start": 57.695,
+  "end": 57.858
+ },
+ {
+  "word": "to",
+  "start": 57.898,
+  "end": 58.02
+ },
+ {
+  "word": "fly",
+  "start": 58.06,
+  "end": 58.223
+ },
+ {
+  "word": "a",
+  "start": 58.263,
+  "end": 58.345
+ },
+ {
+  "word": "red",
+  "start": 58.385,
+  "end": 58.548
+ },
+ {
+  "word": "flag,",
+  "start": 58.588,
+  "end": 58.833
+ },
+ {
+  "word": "and",
+  "start": 58.873,
+  "end": 59.036
+ },
+ {
+  "word": "cities",
+  "start": 59.076,
+  "end": 59.362
+ },
+ {
+  "word": "kept",
+  "start": 59.402,
+  "end": 59.606
+ },
+ {
+  "word": "dangerous",
+  "start": 59.646,
+  "end": 60.053
+ },
+ {
+  "word": "cargo",
+  "start": 60.093,
+  "end": 60.338
+ },
+ {
+  "word": "away",
+  "start": 60.378,
+  "end": 60.582
+ },
+ {
+  "word": "from",
+  "start": 60.622,
+  "end": 60.826
+ },
+ {
+  "word": "crowded",
+  "start": 60.866,
+  "end": 61.192
+ },
+ {
+  "word": "harbours.",
+  "start": 61.232,
+  "end": 61.64
+ },
+ {
+  "word": "Boston",
+  "start": 61.64,
+  "end": 62.002
+ },
+ {
+  "word": "sent",
+  "start": 62.042,
+  "end": 62.301
+ },
+ {
+  "word": "help",
+  "start": 62.341,
+  "end": 62.599
+ },
+ {
+  "word": "the",
+  "start": 62.639,
+  "end": 62.846
+ },
+ {
+  "word": "same",
+  "start": 62.886,
+  "end": 63.144
+ },
+ {
+  "word": "day.",
+  "start": 63.184,
+  "end": 63.443
+ },
+ {
+  "word": "Every",
+  "start": 63.443,
+  "end": 63.678
+ },
+ {
+  "word": "year",
+  "start": 63.718,
+  "end": 63.915
+ },
+ {
+  "word": "since,",
+  "start": 63.955,
+  "end": 64.229
+ },
+ {
+  "word": "Nova",
+  "start": 64.269,
+  "end": 64.466
+ },
+ {
+  "word": "Scotia",
+  "start": 64.506,
+  "end": 64.781
+ },
+ {
+  "word": "has",
+  "start": 64.821,
+  "end": 64.978
+ },
+ {
+  "word": "sent",
+  "start": 65.018,
+  "end": 65.214
+ },
+ {
+  "word": "Boston",
+  "start": 65.254,
+  "end": 65.529
+ },
+ {
+  "word": "a",
+  "start": 65.569,
+  "end": 65.648
+ },
+ {
+  "word": "Christmas",
+  "start": 65.688,
+  "end": 66.08
+ },
+ {
+  "word": "tree",
+  "start": 66.12,
+  "end": 66.317
+ },
+ {
+  "word": "a",
+  "start": 66.357,
+  "end": 66.435
+ },
+ {
+  "word": "thank-you",
+  "start": 66.475,
+  "end": 66.868
+ },
+ {
+  "word": "that",
+  "start": 66.908,
+  "end": 67.104
+ },
+ {
+  "word": "has",
+  "start": 67.144,
+  "end": 67.302
+ },
+ {
+  "word": "lasted",
+  "start": 67.342,
+  "end": 67.616
+ },
+ {
+  "word": "over",
+  "start": 67.656,
+  "end": 67.853
+ },
+ {
+  "word": "a",
+  "start": 67.893,
+  "end": 67.971
+ },
+ {
+  "word": "century.",
+  "start": 68.011,
+  "end": 68.365
+ }
+]

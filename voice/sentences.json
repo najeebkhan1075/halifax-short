@@ -1,0 +1,147 @@
+{
+ "full_duration": 68.364792,
+ "sentence_sum_raw": 74.31046,
+ "scale": 0.9199888144952943,
+ "sentences": [
+  {
+   "sentence": "A city was flattened by one ship \u2014 and nobody there knew the ship was a bomb.",
+   "start": 0.0,
+   "end": 3.402,
+   "duration": 3.402,
+   "words": 16
+  },
+  {
+   "sentence": "Halifax, Nova Scotia, December sixth, nineteen seventeen.",
+   "start": 3.402,
+   "end": 6.218,
+   "duration": 2.816,
+   "words": 7
+  },
+  {
+   "sentence": "The French ship Mont-Blanc carried nearly three thousand tonnes of explosives for the war in Europe.",
+   "start": 6.218,
+   "end": 10.287,
+   "duration": 4.069,
+   "words": 16
+  },
+  {
+   "sentence": "It flew no warning flag.",
+   "start": 10.287,
+   "end": 12.009,
+   "duration": 1.722,
+   "words": 5
+  },
+  {
+   "sentence": "At half past eight, the Mont-Blanc met the Norwegian ship Imo in the narrow channel.",
+   "start": 12.009,
+   "end": 15.918,
+   "duration": 3.909,
+   "words": 15
+  },
+  {
+   "sentence": "Both tried to pass.",
+   "start": 15.918,
+   "end": 17.16,
+   "duration": 1.242,
+   "words": 4
+  },
+  {
+   "sentence": "They scraped together, slow as walking.",
+   "start": 17.16,
+   "end": 19.336,
+   "duration": 2.176,
+   "words": 6
+  },
+  {
+   "sentence": "The crash broke open barrels of benzol on deck, and sparks set them alight.",
+   "start": 19.336,
+   "end": 22.871,
+   "duration": 3.536,
+   "words": 14
+  },
+  {
+   "sentence": "The crew rowed away.",
+   "start": 22.871,
+   "end": 24.407,
+   "duration": 1.536,
+   "words": 4
+  },
+  {
+   "sentence": "The burning ship drifted toward the pier, while crowds gathered to watch the fire.",
+   "start": 24.407,
+   "end": 28.289,
+   "duration": 3.882,
+   "words": 14
+  },
+  {
+   "sentence": "Twenty minutes later, at nine oh four, the Mont-Blanc exploded \u2014 the biggest human-made explosion the world had ever seen.",
+   "start": 28.289,
+   "end": 33.878,
+   "duration": 5.589,
+   "words": 19
+  },
+  {
+   "sentence": "Luckily, the crew warned some people as they rowed away, and a train dispatcher stayed at his telegraph, warning an express train to stop.",
+   "start": 33.878,
+   "end": 39.627,
+   "duration": 5.749,
+   "words": 24
+  },
+  {
+   "sentence": "Unluckily, nearly two thousand people were killed, and nine thousand were hurt.",
+   "start": 39.627,
+   "end": 43.429,
+   "duration": 3.802,
+   "words": 12
+  },
+  {
+   "sentence": "The cargo was not one explosion.",
+   "start": 43.429,
+   "end": 45.551,
+   "duration": 2.122,
+   "words": 6
+  },
+  {
+   "sentence": "It was a chain.",
+   "start": 45.551,
+   "end": 46.82,
+   "duration": 1.269,
+   "words": 4
+  },
+  {
+   "sentence": "The benzol burned first, heating the picric acid and TNT below, until the whole load went off at once.",
+   "start": 46.82,
+   "end": 51.636,
+   "duration": 4.816,
+   "words": 19
+  },
+  {
+   "sentence": "It is like a row of dominoes \u2014 push the first one, and the last one falls just as hard.",
+   "start": 51.636,
+   "end": 55.945,
+   "duration": 4.309,
+   "words": 19
+  },
+  {
+   "sentence": "After that, ships carrying explosives had to fly a red flag, and cities kept dangerous cargo away from crowded harbours.",
+   "start": 55.945,
+   "end": 61.64,
+   "duration": 5.696,
+   "words": 20
+  },
+  {
+   "sentence": "Boston sent help the same day.",
+   "start": 61.64,
+   "end": 63.443,
+   "duration": 1.802,
+   "words": 6
+  },
+  {
+   "sentence": "Every year since, Nova Scotia has sent Boston a Christmas tree \u2014 a thank-you that has lasted over a century.",
+   "start": 63.443,
+   "end": 68.365,
+   "duration": 4.922,
+   "words": 19
+  }
+ ]
+}

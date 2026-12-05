@@ -1,0 +1,10 @@
+node_modules/
+remotion/node_modules
+remotion/tmp/
+tmp/
+out/
+__pycache__/
+audio/__pycache__/
+audio/_cache/
+.DS_Store
+*.log
