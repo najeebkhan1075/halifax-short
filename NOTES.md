@@ -189,3 +189,12 @@
 - [ ] ffprobe: 1440x2560, 30 fps, ~68.4 s, h264 + AAC
 - [ ] short_qa.py report: black/white/frozen/pop frames, loudness
 - [ ] Spot-check contact sheets visually; Opus look audit
+
+## Kaggle launch — 2026-12-05 ~09:45 UTC (launch subagent)
+- Project verified READY: audio/mix.wav 68.364792 s, shots.json 2051 frames, notebook 13 cells, harbour world built, tsc clean (per build subagent 08:22 UTC).
+- Notebook patched for test-first flow: now 15 cells — cell 0 updated (blockers done), clone made idempotent, NEW cells 8-9 render the 50-frame test (f1600-1649 dominoes + f1780-1799 red flag) to out/halifax/test/ for visual inspection BEFORE the full 42-chunk loop. Validated JSON (nbformat 4).
+- Local git repo prepared and committed: `3f0b00c`, 77 files, remote origin https://github.com/najeebkhan1075/halifax-short.git, identity najeebkhan1075. Largest files 19 MB (mix.wav + 3 stems) — under GitHub's 100 MB/file limit; total push ~85 MB.
+- BLOCKED — needs the parent agent's live browser (subagent cannot use a browser, gh CLI is NOT authenticated on this VM, no Kaggle token/CLI exists):
+  1. Create the EMPTY PUBLIC repo najeebkhan1075/halifax-short on github.com (signed-in session), then run `git push -u origin main` from ~/workspace/halifax-short.
+  2. On Kaggle (Najeebkkk, 2x T4): create Notebook from kaggle/notebook.ipynb, enable Internet + GPU T4 x2, run cells 1-9 interactively (GPU check + 50-frame test), inspect f1600/f1780+ frames, THEN run the full chunk loop (cell 12) via Save & Run All.
+- Vasa untouched: driver PID 1752 alive, c04 rendering since 09:33 UTC; no local Halifax Chrome render started.
