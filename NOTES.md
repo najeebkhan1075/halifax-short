@@ -198,3 +198,11 @@
   1. Create the EMPTY PUBLIC repo najeebkhan1075/halifax-short on github.com (signed-in session), then run `git push -u origin main` from ~/workspace/halifax-short.
   2. On Kaggle (Najeebkkk, 2x T4): create Notebook from kaggle/notebook.ipynb, enable Internet + GPU T4 x2, run cells 1-9 interactively (GPU check + 50-frame test), inspect f1600/f1780+ frames, THEN run the full chunk loop (cell 12) via Save & Run All.
 - Vasa untouched: driver PID 1752 alive, c04 rendering since 09:33 UTC; no local Halifax Chrome render started.
+
+## Kaggle launch — 2026-12-05 ~12:15 UTC (subagent)
+- Repo created public: https://github.com/najeebkhan1075/halifax-short
+- Pushed commit 3014b22 (master, 76 files). node_modules symlink NOT committed (verified empty).
+- Backup GitHub workflow file HELD OUT of push: gh OAuth token lacks `workflow` scope (same as Hindenburg). Copy at /tmp/halifax-workflow/render.yml, local file still on disk. Do NOT run GitHub workflow while Kaggle renders.
+- Kaggle: NO api token / CLI on VM (no ~/.kaggle/, no kaggle.json). Notebook creation + run MUST go through device browser (signed in as Najeebkkk, 2xT4, Internet+GPU).
+- Notebook kaggle/notebook.ipynb: 15 cells valid. Cells 8-9 = 50-frame test (shots 8-9, f1600/f1780+), cells 10-11 = full 42x50-frame run, cell 14 = stitch+mux+QA.
+- Vasa untouched: driver PID 1824, c05 rendering 780-974, c01-c04 SKIP.
